@@ -1,0 +1,390 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClearPoint Health | Lab Results</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-body">
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <div class="brand">
+                <span class="brand-icon">+</span>
+
+                <div>
+                    <h2>ClearPoint Health</h2>
+                    <p>Patient Portal</p>
+                </div>
+            </div>
+
+            <p class="menu-label">MAIN MENU</p>
+
+            <nav class="sidebar-nav">
+
+                <a href="dashboard.html">Dashboard</a>
+                <a href="appointments.html">Appointments</a>
+                <a href="medical-records.html">Medical Records</a>
+                <a href="lab-results.html" class="active">Lab Results</a>
+               <a href="prescriptions.html">Prescriptions</a>
+               <a href="messages.html">Messages</a>
+                <a href="profile.html">My Profile</a>
+
+            </nav>
+
+            <a href="index.html" class="logout-btn">Sign out</a>
+
+        </aside>
+
+        <!-- Main Content -->
+
+        <main class="dashboard-main">
+
+            <header class="dashboard-header">
+
+                <h2>Lab Results</h2>
+
+                <div class="patient-profile">
+
+                    <div class="profile-avatar">SM</div>
+
+                    <div>
+                        <h4>Sarah Mitchell</h4>
+                        <p>Patient</p>
+                    </div>
+
+                </div>
+
+            </header>
+
+            <div class="dashboard-content">
+
+                <div class="page-heading">
+
+                    <h1>My Lab Results</h1>
+
+                    <p>Review your laboratory tests and results.</p>
+
+                </div>
+
+                <!-- Overview Cards -->
+
+                <section class="overview-cards">
+
+                    <div class="overview-card">
+                        <h3>Total Results</h3>
+                        <h2>2</h2>
+                        <p>Available</p>
+                    </div>
+
+                    <div class="overview-card">
+                        <h3>Reviewed</h3>
+                        <h2>2</h2>
+                        <p>By provider</p>
+                    </div>
+
+                    <div class="overview-card">
+                        <h3>Pending</h3>
+                        <h2>0</h2>
+                        <p>Awaiting results</p>
+                    </div>
+
+                </section>
+
+                <!-- Lab Results Filter -->
+
+                <div class="lab-toolbar">
+
+                    <h2>Laboratory Reports</h2>
+
+                    <select id="labFilter" aria-label="Filter lab results">
+
+                        <option value="all">All Test Types</option>
+                        <option value="blood">Blood Tests</option>
+                        <option value="metabolic">Metabolic Tests</option>
+
+                    </select>
+
+                </div>
+
+                <!-- Complete Blood Count -->
+
+                <section class="lab-card" data-type="blood">
+
+                    <div class="lab-card-header">
+
+                        <div>
+                            <h2>Complete Blood Count (CBC)</h2>
+                            <p>December 10, 2026 | Dr. Emily Carter</p>
+                        </div>
+
+                        <span class="status-confirmed">Reviewed</span>
+
+                    </div>
+
+                    <!-- White Blood Cell Count -->
+
+                    <div class="lab-result">
+
+                        <div class="lab-result-heading">
+                            <h3>White Blood Cell Count</h3>
+                            <span class="result-normal">Within range</span>
+                        </div>
+
+                        <div class="lab-value">
+                            6.4 <span>× 10³/µL</span>
+                        </div>
+
+                        <div class="range-bar"
+                            data-value="6.4"
+                            data-low="4"
+                            data-high="11">
+
+                            <div class="range-marker"></div>
+
+                        </div>
+
+                        <div class="range-labels">
+                            <span>Low</span>
+                            <span>Within range</span>
+                            <span>High</span>
+                        </div>
+
+                        <p class="reference-range">
+                            Reference range: 4.0 – 11.0 × 10³/µL
+                        </p>
+
+                    </div>
+
+                    <!-- Hemoglobin -->
+
+                    <div class="lab-result">
+
+                        <div class="lab-result-heading">
+                            <h3>Hemoglobin</h3>
+                            <span class="result-normal">Within range</span>
+                        </div>
+
+                        <div class="lab-value">
+                            13.5 <span>g/dL</span>
+                        </div>
+
+                        <div class="range-bar"
+                            data-value="13.5"
+                            data-low="12"
+                            data-high="15.5">
+
+                            <div class="range-marker"></div>
+
+                        </div>
+
+                        <div class="range-labels">
+                            <span>Low</span>
+                            <span>Within range</span>
+                            <span>High</span>
+                        </div>
+
+                        <p class="reference-range">
+                            Reference range: 12.0 – 15.5 g/dL
+                        </p>
+
+                    </div>
+
+                    <!-- Platelet Count -->
+
+                    <div class="lab-result">
+
+                        <div class="lab-result-heading">
+                            <h3>Platelet Count</h3>
+                            <span class="result-normal">Within range</span>
+                        </div>
+
+                        <div class="lab-value">
+                            245 <span>× 10³/µL</span>
+                        </div>
+
+                        <div class="range-bar"
+                            data-value="245"
+                            data-low="150"
+                            data-high="450">
+
+                            <div class="range-marker"></div>
+
+                        </div>
+
+                        <div class="range-labels">
+                            <span>Low</span>
+                            <span>Within range</span>
+                            <span>High</span>
+                        </div>
+
+                        <p class="reference-range">
+                            Reference range: 150 – 450 × 10³/µL
+                        </p>
+
+                    </div>
+
+                    <button type="button"
+                        class="lab-download-btn"
+                        data-report="cbc">
+
+                        Download Lab Report
+
+                    </button>
+
+                </section>
+
+                <!-- Basic Metabolic Panel -->
+
+                <section class="lab-card" data-type="metabolic">
+
+                    <div class="lab-card-header">
+
+                        <div>
+                            <h2>Basic Metabolic Panel (BMP)</h2>
+                            <p>November 12, 2026 | Dr. Michael Reed</p>
+                        </div>
+
+                        <span class="status-confirmed">Reviewed</span>
+
+                    </div>
+
+                    <!-- Fasting Glucose -->
+
+                    <div class="lab-result">
+
+                        <div class="lab-result-heading">
+                            <h3>Fasting Glucose</h3>
+                            <span class="result-normal">Within range</span>
+                        </div>
+
+                        <div class="lab-value">
+                            92 <span>mg/dL</span>
+                        </div>
+
+                        <div class="range-bar"
+                            data-value="92"
+                            data-low="70"
+                            data-high="99">
+
+                            <div class="range-marker"></div>
+
+                        </div>
+
+                        <div class="range-labels">
+                            <span>Low</span>
+                            <span>Within range</span>
+                            <span>High</span>
+                        </div>
+
+                        <p class="reference-range">
+                            Reference range: 70 – 99 mg/dL
+                        </p>
+
+                    </div>
+
+                    <!-- Sodium -->
+
+                    <div class="lab-result">
+
+                        <div class="lab-result-heading">
+                            <h3>Sodium</h3>
+                            <span class="result-normal">Within range</span>
+                        </div>
+
+                        <div class="lab-value">
+                            140 <span>mmol/L</span>
+                        </div>
+
+                        <div class="range-bar"
+                            data-value="140"
+                            data-low="135"
+                            data-high="145">
+
+                            <div class="range-marker"></div>
+
+                        </div>
+
+                        <div class="range-labels">
+                            <span>Low</span>
+                            <span>Within range</span>
+                            <span>High</span>
+                        </div>
+
+                        <p class="reference-range">
+                            Reference range: 135 – 145 mmol/L
+                        </p>
+
+                    </div>
+
+                    <!-- Potassium -->
+
+                    <div class="lab-result">
+
+                        <div class="lab-result-heading">
+                            <h3>Potassium</h3>
+                            <span class="result-normal">Within range</span>
+                        </div>
+
+                        <div class="lab-value">
+                            4.2 <span>mmol/L</span>
+                        </div>
+
+                        <div class="range-bar"
+                            data-value="4.2"
+                            data-low="3.5"
+                            data-high="5.1">
+
+                            <div class="range-marker"></div>
+
+                        </div>
+
+                        <div class="range-labels">
+                            <span>Low</span>
+                            <span>Within range</span>
+                            <span>High</span>
+                        </div>
+
+                        <p class="reference-range">
+                            Reference range: 3.5 – 5.1 mmol/L
+                        </p>
+
+                    </div>
+
+                    <button type="button"
+                        class="lab-download-btn"
+                        data-report="bmp">
+
+                        Download Lab Report
+
+                    </button>
+
+                </section>
+
+                <p class="records-disclaimer">
+
+                    Demonstration portal. All laboratory results are
+                    fictional. Reference ranges are illustrative and
+                    should not be used for medical decisions.
+
+                </p>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

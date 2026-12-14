@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClearPoint Health | Medical Records</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-body">
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <div class="brand">
+                <span class="brand-icon">+</span>
+
+                <div>
+                    <h2>ClearPoint Health</h2>
+                    <p>Patient Portal</p>
+                </div>
+            </div>
+
+            <p class="menu-label">MAIN MENU</p>
+
+            <nav class="sidebar-nav">
+
+                <a href="dashboard.html">Dashboard</a>
+                <a href="appointments.html">Appointments</a>
+                <a href="medical-records.html" class="active">Medical Records</a>
+               <a href="lab-results.html">Lab Results</a>
+                <a href="prescriptions.html">Prescriptions</a>
+               <a href="messages.html">Messages</a>
+                <a href="profile.html">My Profile</a>
+
+            </nav>
+
+            <a href="index.html" class="logout-btn">Sign out</a>
+
+        </aside>
+
+        <!-- Main Content -->
+
+        <main class="dashboard-main">
+
+            <header class="dashboard-header">
+
+                <h2>Medical Records</h2>
+
+                <div class="patient-profile">
+
+                    <div class="profile-avatar">SM</div>
+
+                    <div>
+                        <h4>Sarah Mitchell</h4>
+                        <p>Patient</p>
+                    </div>
+
+                </div>
+
+            </header>
+
+            <div class="dashboard-content">
+
+                <!-- Page Heading -->
+
+                <div class="page-heading">
+
+                    <h1>My Medical Records</h1>
+
+                    <p>Access your visit history and medical documents.</p>
+
+                </div>
+
+                <!-- Record Overview -->
+
+                <section class="overview-cards">
+
+                    <div class="overview-card">
+                        <h3>Total Records</h3>
+                        <h2>4</h2>
+                        <p>Available</p>
+                    </div>
+
+                    <div class="overview-card">
+                        <h3>Visit Summaries</h3>
+                        <h2>2</h2>
+                        <p>Documents</p>
+                    </div>
+
+                    <div class="overview-card">
+                        <h3>Medical Reports</h3>
+                        <h2>2</h2>
+                        <p>Documents</p>
+                    </div>
+
+                </section>
+
+                <!-- Medical Records -->
+
+                <section class="records-section">
+
+                    <h2>Record History</h2>
+
+                    <!-- Search and Filter -->
+
+                    <div class="records-toolbar">
+
+                        <input
+                            type="search"
+                            id="recordSearch"
+                            aria-label="Search medical records"
+                            placeholder="Search medical records...">
+
+                        <select id="recordFilter"
+                            aria-label="Filter record type">
+
+                            <option value="all">All Record Types</option>
+                            <option value="Visit Summary">Visit Summaries</option>
+                            <option value="Medical Report">Medical Reports</option>
+
+                        </select>
+
+                    </div>
+
+                    <!-- Records Table -->
+
+                    <div class="table-wrapper">
+
+                        <table class="records-table">
+
+                            <thead>
+
+                                <tr>
+                                    <th scope="col">Date</th>
+                                    <th scope="col">Record</th>
+                                    <th scope="col">Provider</th>
+                                    <th scope="col">Type</th>
+                                    <th scope="col">Action</th>
+                                </tr>
+
+                            </thead>
+
+                            <tbody id="recordsTableBody">
+
+                                <tr>
+                                    <td>Nov 12, 2026</td>
+                                    <td>Annual Physical</td>
+                                    <td>Dr. Emily Carter</td>
+                                    <td>
+                                        <span class="record-type">
+                                            Visit Summary
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <button class="view-record-btn"
+                                            data-record="1">
+                                            View Record
+                                        </button>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>Oct 24, 2026</td>
+                                    <td>Follow-up Visit</td>
+                                    <td>Dr. Michael Reed</td>
+                                    <td>
+                                        <span class="record-type">
+                                            Visit Summary
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <button class="view-record-btn"
+                                            data-record="2">
+                                            View Record
+                                        </button>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>Sep 16, 2026</td>
+                                    <td>Blood Test Report</td>
+                                    <td>Dr. Olivia Bennett</td>
+                                    <td>
+                                        <span class="record-type">
+                                            Medical Report
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <button class="view-record-btn"
+                                            data-record="3">
+                                            View Record
+                                        </button>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>Aug 05, 2026</td>
+                                    <td>Physical Examination</td>
+                                    <td>Dr. Emily Carter</td>
+                                    <td>
+                                        <span class="record-type">
+                                            Medical Report
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <button class="view-record-btn"
+                                            data-record="4">
+                                            View Record
+                                        </button>
+                                    </td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                    <p class="records-disclaimer">
+                        Demonstration portal. All patient information
+                        and medical records are fictional.
+                    </p>
+
+                </section>
+
+            </div>
+
+        </main>
+
+    </div>
+
+<!-- Medical Record Modal -->
+
+<dialog id="recordModal" class="record-modal">
+
+    <div class="modal-header">
+
+        <div>
+            <h2 id="modalTitle">Medical Record</h2>
+            <p>ClearPoint Health | Patient Portal</p>
+        </div>
+
+        <button type="button" id="closeModal"
+            class="close-modal"
+            aria-label="Close medical record">
+            &times;
+        </button>
+
+    </div>
+
+    <div class="modal-body">
+
+        <div class="modal-record-grid">
+
+            <div>
+                <span>Patient Name</span>
+                <h4 id="modalPatientName">Sarah Mitchell</h4>
+            </div>
+
+            <div>
+                <span>Record ID</span>
+                <h4 id="modalRecordId"></h4>
+            </div>
+
+            <div>
+                <span>Healthcare Provider</span>
+                <h4 id="modalProvider"></h4>
+            </div>
+
+            <div>
+                <span>Visit Date</span>
+                <h4 id="modalDate"></h4>
+            </div>
+
+        </div>
+
+        <div class="medical-summary">
+
+            <h3>Visit Summary</h3>
+            <p id="modalSummary"></p>
+
+            <h3>Provider Notes</h3>
+            <p id="modalNotes"></p>
+
+        </div>
+
+        <p class="records-disclaimer">
+            This medical record contains fictional information
+            for demonstration purposes only.
+        </p>
+
+        <button type="button" id="downloadRecord"
+            class="login-btn">
+            Download Medical Record
+        </button>
+
+    </div>
+
+</dialog>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

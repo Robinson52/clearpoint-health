@@ -1,0 +1,429 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClearPoint Health | Messages</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-body">
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <div class="brand">
+                <span class="brand-icon">+</span>
+
+                <div>
+                    <h2>ClearPoint Health</h2>
+                    <p>Patient Portal</p>
+                </div>
+            </div>
+
+            <p class="menu-label">MAIN MENU</p>
+
+            <nav class="sidebar-nav">
+
+                <a href="dashboard.html">Dashboard</a>
+                <a href="appointments.html">Appointments</a>
+                <a href="medical-records.html">Medical Records</a>
+                <a href="lab-results.html">Lab Results</a>
+                <a href="prescriptions.html">Prescriptions</a>
+                <a href="messages.html" class="active">Messages</a>
+                <a href="profile.html">My Profile</a>
+
+            </nav>
+
+            <a href="index.html" class="logout-btn">Sign out</a>
+
+        </aside>
+
+        <!-- Main Content -->
+
+        <main class="dashboard-main">
+
+            <header class="dashboard-header">
+
+                <h2>Messages</h2>
+
+                <div class="patient-profile">
+
+                    <div class="profile-avatar">SM</div>
+
+                    <div>
+                        <h4>Sarah Mitchell</h4>
+                        <p>Patient</p>
+                    </div>
+
+                </div>
+
+            </header>
+
+            <div class="dashboard-content">
+
+                <!-- Page Heading -->
+
+                <div class="messages-heading">
+
+                    <div class="page-heading">
+
+                        <h1>My Messages</h1>
+
+                        <p>Stay connected with your healthcare team.</p>
+
+                    </div>
+
+                    <button type="button"
+                        id="composeBtn"
+                        class="compose-btn">
+
+                        + Compose Message
+
+                    </button>
+
+                </div>
+
+                <!-- Message Overview -->
+
+                <section class="overview-cards">
+
+                   <div class="overview-card">
+    <h3>Unread Messages</h3>
+    <h2 id="unreadCount">3</h2>
+    <p>New messages</p>
+</div>
+
+                    <div class="overview-card">
+                        <h3>Sent Messages</h3>
+                        <h2 id="sentCount">0</h2>
+                        <p>Outgoing messages</p>
+                    </div>
+
+                    <div class="overview-card">
+                        <h3>Archived Messages</h3>
+                        <h2 id="archivedCount">0</h2>
+                        <p>Saved conversations</p>
+                    </div>
+
+                </section>
+
+                <!-- Messaging Section -->
+
+                <section class="messages-section">
+
+                    <!-- Message Tabs -->
+
+                    <div class="message-tabs">
+
+                        <button class="message-tab active"
+                            data-folder="inbox">
+
+                            Inbox
+
+                        </button>
+
+                        <button class="message-tab"
+                            data-folder="sent">
+
+                            Sent
+
+                        </button>
+
+                        <button class="message-tab"
+                            data-folder="archived">
+
+                            Archived
+
+                        </button>
+
+                    </div>
+
+                    <!-- Message Search -->
+
+                    <div class="message-search">
+
+                        <input type="search"
+                            id="messageSearch"
+                            aria-label="Search messages"
+                            placeholder="Search messages...">
+
+                    </div>
+
+                    <!-- Message List -->
+
+                    <div id="messagesList">
+
+                        <!-- Message 1 -->
+
+                        <button type="button"
+                            class="message-row unread"
+                            data-message="1">
+
+                            <div class="sender-avatar">EC</div>
+
+                            <div class="message-info">
+
+                                <h3>Dr. Emily Carter</h3>
+
+                                <h4>Welcome to ClearPoint Health</h4>
+
+                                <p>Hello Sarah, welcome to your patient portal...</p>
+
+                            </div>
+
+                            <div class="message-meta">
+
+                                <span>Dec 14</span>
+
+                                <span class="unread-dot"></span>
+
+                            </div>
+
+                        </button>
+
+                        <!-- Message 2 -->
+
+                        <button type="button"
+                            class="message-row unread"
+                            data-message="2">
+
+                            <div class="sender-avatar">MR</div>
+
+                            <div class="message-info">
+
+                                <h3>Dr. Michael Reed</h3>
+
+                                <h4>Laboratory Results Available</h4>
+
+                                <p>Your laboratory report is now available...</p>
+
+                            </div>
+
+                            <div class="message-meta">
+
+                                <span>Dec 12</span>
+
+                                <span class="unread-dot"></span>
+
+                            </div>
+
+                        </button>
+
+                        <!-- Message 3 -->
+
+                        <button type="button"
+                            class="message-row unread"
+                            data-message="3">
+
+                            <div class="sender-avatar">CP</div>
+
+                            <div class="message-info">
+
+                                <h3>ClearPoint Pharmacy</h3>
+
+                                <h4>Prescription Information</h4>
+
+                                <p>You can manage your prescriptions through the portal...</p>
+
+                            </div>
+
+                            <div class="message-meta">
+
+                                <span>Dec 10</span>
+
+                                <span class="unread-dot"></span>
+
+                            </div>
+
+                        </button>
+
+                    </div>
+
+                </section>
+
+                <p class="records-disclaimer">
+
+                    Demonstration portal. All messages are fictional.
+                    Do not enter real medical or personal information.
+                    This messaging system does not contact healthcare providers.
+
+                </p>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <!-- Read Message Modal -->
+
+    <dialog id="messageModal"
+        class="record-modal"
+        aria-labelledby="messageModalSubject">
+
+        <div class="modal-header">
+
+            <div>
+                <h2 id="messageModalSubject">Message</h2>
+                <p>ClearPoint Health | Patient Messaging</p>
+            </div>
+
+            <button type="button"
+                id="closeMessageModal"
+                class="close-modal"
+                aria-label="Close message">
+
+                &times;
+
+            </button>
+
+        </div>
+
+        <div class="modal-body">
+
+            <div class="message-sender-details">
+
+                <h3 id="messageModalSender"></h3>
+
+                <p id="messageModalDate"></p>
+
+            </div>
+
+            <p id="messageModalBody"
+                class="message-body-text"></p>
+
+            
+<div class="message-actions">
+
+    <button type="button"
+        id="replyBtn"
+        class="compose-btn">
+        Reply
+    </button>
+
+    <button type="button"
+        id="archiveBtn"
+        class="archive-btn">
+        Archive Message
+    </button>
+
+    <button type="button"
+        id="deleteMessageBtn"
+        class="delete-message-btn">
+        Delete Message
+    </button>
+
+</div>
+
+        </div>
+
+    </dialog>
+
+    <!-- Compose Message Modal -->
+
+    <dialog id="composeModal"
+        class="record-modal"
+        aria-labelledby="composeTitle">
+
+        <div class="modal-header">
+
+            <div>
+                <h2 id="composeTitle">New Message</h2>
+                <p>Contact your healthcare team</p>
+            </div>
+
+            <button type="button"
+                id="closeComposeModal"
+                class="close-modal"
+                aria-label="Close compose window">
+
+                &times;
+
+            </button>
+
+        </div>
+
+        <div class="modal-body">
+
+            <form id="composeForm">
+
+                <div class="form-group">
+
+                    <label for="messageRecipient">Recipient</label>
+
+                    <select id="messageRecipient" required>
+
+                        <option value="">Select a recipient</option>
+
+                        <option value="Dr. Emily Carter">
+                            Dr. Emily Carter
+                        </option>
+
+                        <option value="Dr. Michael Reed">
+                            Dr. Michael Reed
+                        </option>
+
+                        <option value="Dr. Olivia Bennett">
+                            Dr. Olivia Bennett
+                        </option>
+
+                        <option value="ClearPoint Pharmacy">
+                            ClearPoint Pharmacy
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="messageSubject">Subject</label>
+
+                    <input type="text"
+                        id="messageSubject"
+                        maxlength="100"
+                        placeholder="Enter message subject"
+                        required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="messageContent">Message</label>
+
+                    <textarea id="messageContent"
+                        rows="6"
+                        maxlength="2000"
+                        placeholder="Write your fictional message here..."
+                        required></textarea>
+
+                </div>
+
+                <p class="records-disclaimer">
+
+                    This is a simulated messaging system.
+                    Messages are not sent to real providers.
+
+                </p>
+
+                <button type="submit" class="login-btn">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </dialog>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

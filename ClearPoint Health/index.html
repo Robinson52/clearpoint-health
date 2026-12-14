@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClearPoint Health | Patient Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="login-container">
+
+        <!-- Left Welcome Section -->
+        <section class="welcome-section">
+
+            <div class="brand">
+                <span class="brand-icon">+</span>
+
+                <div>
+                    <h2>ClearPoint Health</h2>
+                    <p>Patient Portal</p>
+                </div>
+            </div>
+
+            <div class="welcome-content">
+                <h1>Your health.<br>
+                    <span>Your connection.</span>
+                </h1>
+
+                <p>Manage your appointments, access medical records,
+                    and stay connected with your healthcare team.</p>
+            </div>
+
+            <footer>
+                ClearPoint Health &copy; 2026
+            </footer>
+
+        </section>
+
+        <!-- Right Login Section -->
+        <section class="login-section">
+
+            <div class="login-card">
+
+                <h2>Welcome back</h2>
+                <p class="subtitle">
+                    Sign in to access your patient portal.
+                </p>
+
+                <form id="loginForm">
+                    <div class="form-group">
+
+    <label for="email">Email address</label>
+
+    <input type="email"
+        id="email"
+        placeholder="Enter your email"
+        required>
+
+</div>
+
+                    
+<div class="form-group">
+
+    <label for="password">Password</label>
+
+    <div class="password-wrapper">
+
+        <input type="password"
+            id="password"
+            placeholder="Enter your password"
+            required>
+
+        <button type="button"
+            id="togglePassword"
+            aria-label="Show password">
+
+            Show
+
+        </button>
+
+    </div>
+
+</div>
+
+
+                    
+
+                    <button type="submit" class="login-btn">
+                        Sign in
+                    </button>
+
+                    <p id="loginMessage" role="status"></p>
+
+                </form>
+
+<div class="demo-account">
+
+    <h3>Explore Our Demo</h3>
+
+    <p>Use the following credentials to explore
+        the fictional patient portal.</p>
+
+    <p><strong>Email:</strong> patient@example.com</p>
+
+    <p><strong>Password:</strong> Patient123!</p>
+
+    <button type="button" id="fillDemoBtn">
+        Use Demo Credentials
+    </button>
+
+</div>
+
+                <p class="signup-text">
+    ClearPoint Health is a fictional healthcare
+    portal developed for demonstration purposes only.
+    Please do not enter real personal or medical information.
+</p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

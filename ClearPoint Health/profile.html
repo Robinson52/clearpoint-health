@@ -1,0 +1,361 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClearPoint Health | My Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-body">
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <div class="brand">
+                <span class="brand-icon">+</span>
+
+                <div>
+                    <h2>ClearPoint Health</h2>
+                    <p>Patient Portal</p>
+                </div>
+            </div>
+
+            <p class="menu-label">MAIN MENU</p>
+
+            <nav class="sidebar-nav">
+
+                <a href="dashboard.html">Dashboard</a>
+                <a href="appointments.html">Appointments</a>
+                <a href="medical-records.html">Medical Records</a>
+                <a href="lab-results.html">Lab Results</a>
+                <a href="prescriptions.html">Prescriptions</a>
+                <a href="messages.html">Messages</a>
+                <a href="profile.html" class="active">My Profile</a>
+
+            </nav>
+
+            <a href="index.html" class="logout-btn">Sign out</a>
+
+        </aside>
+
+        <!-- Main Content -->
+
+        <main class="dashboard-main">
+
+            <header class="dashboard-header">
+
+                <h2>My Profile</h2>
+
+                <div class="patient-profile">
+
+                    <div class="profile-avatar">SM</div>
+
+                    <div>
+                        <h4>Sarah Mitchell</h4>
+                        <p>Patient</p>
+                    </div>
+
+                </div>
+
+            </header>
+
+            <div class="dashboard-content">
+
+                <div class="page-heading">
+
+                    <h1>My Profile &amp; Settings</h1>
+
+                    <p>Manage your personal information and portal preferences.</p>
+
+                </div>
+
+                <!-- Patient Profile Card -->
+
+                <section class="profile-card">
+
+                    <div class="profile-card-header">
+
+                        <div class="large-profile-avatar"
+                            id="profilePreview">
+
+                            SM
+
+                        </div>
+
+                        <div class="profile-card-info">
+
+                            <h2 id="profileDisplayName">
+                                Sarah Mitchell
+                            </h2>
+
+                            <p>Patient ID: CPH-10248</p>
+
+                            <label for="profileUpload"
+                                class="upload-photo-btn">
+
+                                Change Profile Picture
+
+                            </label>
+
+                            <input type="file"
+                                id="profileUpload"
+                                accept="image/png,image/jpeg,image/webp"
+                                hidden>
+
+                        </div>
+
+                    </div>
+
+                    <h2 class="profile-section-title">
+                        Personal Information
+                    </h2>
+
+                    <form id="profileForm">
+
+                        <div class="profile-form-grid">
+
+                            <div class="form-group">
+
+                                <label for="firstName">First Name</label>
+
+                                <input type="text"
+                                    id="firstName"
+                                    value="Sarah"
+                                    required>
+
+                            </div>
+
+                            <div class="form-group">
+
+                                <label for="lastName">Last Name</label>
+
+                                <input type="text"
+                                    id="lastName"
+                                    value="Mitchell"
+                                    required>
+
+                            </div>
+
+                            <div class="form-group">
+
+                                <label for="profileEmail">Email Address</label>
+
+                                <input type="email"
+                                    id="profileEmail"
+                                    value="patient@example.com"
+                                    required>
+
+                            </div>
+
+                            <div class="form-group">
+
+                                <label for="profilePhone">Phone Number</label>
+
+                                <input type="tel"
+                                    id="profilePhone"
+                                    value="828-555-0102"
+                                    required>
+
+                            </div>
+
+                            <div class="form-group">
+
+                                <label for="birthDate">Date of Birth</label>
+
+                                <input type="date"
+                                    id="birthDate"
+                                    value="1995-08-14"
+                                    required>
+
+                            </div>
+
+                            <div class="form-group">
+
+                                <label for="pharmacy">
+                                    Preferred Pharmacy
+                                </label>
+
+                                <select id="pharmacy">
+
+                                    <option>ClearPoint Pharmacy</option>
+                                    <option>Westbrook Pharmacy</option>
+                                    <option>NorthBridge Pharmacy</option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+                        <button type="submit" class="login-btn">
+                            Save Changes
+                        </button>
+
+                        <p id="profileMessage" role="status"></p>
+
+                    </form>
+
+                </section>
+
+                <!-- Notification Settings -->
+
+                <section class="settings-card">
+
+                    <h2>Notification Settings</h2>
+
+                    <p class="settings-description">
+
+                        Customize how you receive portal notifications.
+
+                    </p>
+
+                    <div class="setting-row">
+
+                        <div>
+
+                            <h3>Notification Sounds</h3>
+
+                            <p>Play a chime when a new message arrives.</p>
+
+                        </div>
+
+                        <label class="toggle-switch">
+
+                            <input type="checkbox"
+                                id="notificationSounds"
+                                aria-label="Notification sounds"
+                                checked>
+
+                            <span class="toggle-slider"></span>
+
+                        </label>
+
+                    </div>
+
+                    <div class="setting-row">
+
+                        <div>
+
+                            <h3>Appointment Reminders</h3>
+
+                            <p>Enable appointment reminder preferences.</p>
+
+                        </div>
+
+                        <label class="toggle-switch">
+
+                            <input type="checkbox"
+                                id="appointmentReminders"
+                                aria-label="Appointment reminders"
+                                checked>
+
+                            <span class="toggle-slider"></span>
+
+                        </label>
+
+                    </div>
+
+                    <div class="setting-row">
+
+                        <div>
+
+                            <h3>New Message Notifications</h3>
+
+                            <p>Display a notification when a message arrives.</p>
+
+                        </div>
+
+                        <label class="toggle-switch">
+
+                            <input type="checkbox"
+                                id="messageNotifications"
+                                aria-label="New message notifications"
+                                checked>
+
+                            <span class="toggle-slider"></span>
+
+                        </label>
+
+                    </div>
+
+                    <div class="setting-row">
+
+                        <div>
+
+                            <h3>Prescription Refill Reminders</h3>
+
+                            <p>Enable prescription reminder preferences.</p>
+
+                        </div>
+
+                        <label class="toggle-switch">
+
+                            <input type="checkbox"
+                                id="refillReminders"
+                                aria-label="Prescription refill reminders"
+                                checked>
+
+                            <span class="toggle-slider"></span>
+
+                        </label>
+
+                    </div>
+
+                    <button type="button"
+                        id="saveSettings"
+                        class="login-btn">
+
+                        Save Preferences
+
+                    </button>
+
+                    <p id="settingsMessage" role="status"></p>
+
+<!-- Reset Demo Data -->
+
+<section class="settings-card reset-card">
+
+    <h2>Reset Demo Data</h2>
+
+    <p>
+        Restore ClearPoint Health to its original demonstration
+        state. This will remove all saved changes to appointments,
+        messages, prescriptions, profiles and preferences.
+    </p>
+
+    <button type="button" id="resetDemoBtn"
+        class="reset-demo-btn">
+
+        Reset Demo Data
+
+    </button>
+
+</section>
+
+                </section>
+
+                <p class="records-disclaimer">
+
+                    Demonstration portal. All patient information
+                    is fictional. Do not enter real personal or
+                    medical information.
+
+                </p>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

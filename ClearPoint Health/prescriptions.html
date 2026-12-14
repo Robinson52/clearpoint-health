@@ -1,0 +1,323 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClearPoint Health | Prescriptions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-body">
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <div class="brand">
+                <span class="brand-icon">+</span>
+
+                <div>
+                    <h2>ClearPoint Health</h2>
+                    <p>Patient Portal</p>
+                </div>
+            </div>
+
+            <p class="menu-label">MAIN MENU</p>
+
+            <nav class="sidebar-nav">
+
+                <a href="dashboard.html">Dashboard</a>
+                <a href="appointments.html">Appointments</a>
+                <a href="medical-records.html">Medical Records</a>
+                <a href="lab-results.html">Lab Results</a>
+                <a href="prescriptions.html" class="active">Prescriptions</a>
+                <a href="messages.html">Messages</a>
+                <a href="profile.html">My Profile</a>
+
+            </nav>
+
+            <a href="index.html" class="logout-btn">Sign out</a>
+
+        </aside>
+
+        <!-- Main Content -->
+
+        <main class="dashboard-main">
+
+            <header class="dashboard-header">
+
+                <h2>Prescriptions</h2>
+
+                <div class="patient-profile">
+
+                    <div class="profile-avatar">SM</div>
+
+                    <div>
+                        <h4>Sarah Mitchell</h4>
+                        <p>Patient</p>
+                    </div>
+
+                </div>
+
+            </header>
+
+            <div class="dashboard-content">
+
+                <!-- Page Heading -->
+
+                <div class="page-heading">
+
+                    <h1>My Prescriptions</h1>
+
+                    <p>Manage your medications and refill requests.</p>
+
+                </div>
+
+                <!-- Overview Cards -->
+
+                <section class="overview-cards">
+
+                    <div class="overview-card">
+                        <h3>Active Prescriptions</h3>
+                        <h2>2</h2>
+                        <p>Current medications</p>
+                    </div>
+
+                    <div class="overview-card">
+                        <h3>Pending Refills</h3>
+                        <h2 id="pendingRefillCount">0</h2>
+                        <p>Awaiting review</p>
+                    </div>
+
+                    <div class="overview-card">
+                        <h3>Past Prescriptions</h3>
+                        <h2>1</h2>
+                        <p>Medication history</p>
+                    </div>
+
+                </section>
+
+                <!-- Search and Filter -->
+
+                <div class="prescription-toolbar">
+
+                    <input type="search"
+                        id="prescriptionSearch"
+                        aria-label="Search prescriptions"
+                        placeholder="Search medications or providers...">
+
+                    <select id="prescriptionFilter"
+                        aria-label="Filter prescriptions">
+
+                        <option value="all">All Prescriptions</option>
+                        <option value="active">Active Prescriptions</option>
+                        <option value="past">Past Prescriptions</option>
+
+                    </select>
+
+                </div>
+
+                <!-- Prescription List -->
+
+                <div id="prescriptionsList">
+
+                    <!-- Medication A -->
+
+                    <section class="prescription-card"
+                        data-id="1"
+                        data-status="active">
+
+                        <div class="prescription-header">
+
+                            <div class="medication-icon">Rx</div>
+
+                            <div class="medication-title">
+                                <h2>Medication A</h2>
+                                <p>Prescribed by Dr. Emily Carter</p>
+                            </div>
+
+                            <span class="prescription-active">
+                                Active
+                            </span>
+
+                        </div>
+
+                        <div class="prescription-details">
+
+                            <div>
+                                <span>Prescription ID</span>
+                                <h4>RX-1001</h4>
+                            </div>
+
+                            <div>
+                                <span>Prescription Date</span>
+                                <h4>November 12, 2026</h4>
+                            </div>
+
+                            <div>
+                                <span>Refills Remaining</span>
+                                <h4>2</h4>
+                            </div>
+
+                            <div>
+                                <span>Preferred Pharmacy</span>
+                                <h4>ClearPoint Pharmacy</h4>
+                            </div>
+
+                        </div>
+
+                        <button type="button"
+                            class="refill-btn"
+                            data-prescription="1">
+
+                            Request Refill
+
+                        </button>
+
+                        <p class="refill-message" role="status"></p>
+
+                    </section>
+
+                    <!-- Medication B -->
+
+                    <section class="prescription-card"
+                        data-id="2"
+                        data-status="active">
+
+                        <div class="prescription-header">
+
+                            <div class="medication-icon">Rx</div>
+
+                            <div class="medication-title">
+                                <h2>Medication B</h2>
+                                <p>Prescribed by Dr. Michael Reed</p>
+                            </div>
+
+                            <span class="prescription-active">
+                                Active
+                            </span>
+
+                        </div>
+
+                        <div class="prescription-details">
+
+                            <div>
+                                <span>Prescription ID</span>
+                                <h4>RX-1002</h4>
+                            </div>
+
+                            <div>
+                                <span>Prescription Date</span>
+                                <h4>October 24, 2026</h4>
+                            </div>
+
+                            <div>
+                                <span>Refills Remaining</span>
+                                <h4>1</h4>
+                            </div>
+
+                            <div>
+                                <span>Preferred Pharmacy</span>
+                                <h4>ClearPoint Pharmacy</h4>
+                            </div>
+
+                        </div>
+
+                        <button type="button"
+                            class="refill-btn"
+                            data-prescription="2">
+
+                            Request Refill
+
+                        </button>
+
+                        <p class="refill-message" role="status"></p>
+
+                    </section>
+
+                    <!-- Past Medication -->
+
+                    <section class="prescription-card"
+                        data-id="3"
+                        data-status="past">
+
+                        <div class="prescription-header">
+
+                            <div class="medication-icon">Rx</div>
+
+                            <div class="medication-title">
+                                <h2>Medication C</h2>
+                                <p>Prescribed by Dr. Olivia Bennett</p>
+                            </div>
+
+                            <span class="prescription-past">
+                                Completed
+                            </span>
+
+                        </div>
+
+                        <div class="prescription-details">
+
+                            <div>
+                                <span>Prescription ID</span>
+                                <h4>RX-1003</h4>
+                            </div>
+
+                            <div>
+                                <span>Prescription Date</span>
+                                <h4>August 5, 2026</h4>
+                            </div>
+
+                            <div>
+                                <span>Refills Remaining</span>
+                                <h4>0</h4>
+                            </div>
+
+                            <div>
+                                <span>Prescription Status</span>
+                                <h4>Completed</h4>
+                            </div>
+
+                        </div>
+
+                        <button type="button"
+                            class="refill-btn" disabled>
+
+                            Refill Unavailable
+
+                        </button>
+
+                    </section>
+
+                </div>
+
+                <p id="noPrescriptions"
+                    class="empty-appointments" hidden>
+
+                    No matching prescriptions found.
+
+                </p>
+
+                <p class="records-disclaimer">
+
+                    Demonstration portal. All medications and
+                    prescriptions are fictional. No requests are
+                    sent to real healthcare providers or pharmacies.
+
+                </p>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClearPoint Health | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-body">
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <div class="brand">
+                <span class="brand-icon">+</span>
+
+                <div>
+                    <h2>ClearPoint Health</h2>
+                    <p>Patient Portal</p>
+                </div>
+            </div>
+
+            <p class="menu-label">MAIN MENU</p>
+
+            <nav class="sidebar-nav">
+
+                <a href="dashboard.html" class="active">Dashboard</a>
+                <a href="appointments.html">Appointments</a>
+                <a href="medical-records.html">Medical Records</a>
+                <a href="lab-results.html">Lab Results</a>
+                <a href="prescriptions.html">Prescriptions</a>
+                <a href="messages.html">Messages</a>
+                <a href="profile.html">My Profile</a>
+
+            </nav>
+
+            <a href="index.html" class="logout-btn">
+                Sign out
+            </a>
+
+        </aside>
+
+        <!-- Main Dashboard -->
+
+        <main class="dashboard-main">
+
+            <!-- Header -->
+
+            <header class="dashboard-header">
+
+                <h2>Dashboard</h2>
+
+                <div class="patient-profile">
+
+                    <div class="profile-avatar">SM</div>
+
+                    <div>
+                        <h4>Sarah Mitchell</h4>
+                        <p>Patient</p>
+                    </div>
+
+                </div>
+
+            </header>
+
+            <div class="dashboard-content">
+
+                <!-- Welcome Banner -->
+
+                <section class="welcome-banner">
+
+                    <h1>Welcome back, Sarah!</h1>
+
+                    <p>Here's what's happening with your health today.</p>
+
+                    <p id="currentDate"></p>
+
+                </section>
+
+                <!-- Overview Cards -->
+
+                
+<section class="overview-cards">
+
+    <div class="overview-card">
+        <h3>Appointments</h3>
+        <h2 id="appointmentCount">0</h2>
+        <p>Upcoming</p>
+    </div>
+
+    <div class="overview-card">
+        <h3>Lab Results</h3>
+        <h2>2</h2>
+        <p>Available</p>
+    </div>
+
+    <div class="overview-card">
+    <h3>Messages</h3>
+    <h2 id="dashboardUnreadCount">3</h2>
+    <p>Unread</p>
+</div>
+
+</section>
+
+
+                <!-- Dashboard Panels -->
+
+                <section class="dashboard-panels">
+
+                    <div class="dashboard-panel">
+
+                        <h2>Upcoming Appointment</h2>
+
+                       <div class="appointment-details" id="nextAppointment">
+
+                            <div class="appointment-date">
+                                <span>DEC</span>
+                                <strong>18</strong>
+                            </div>
+
+                            <div class="appointment-info">
+                                <h3>Annual Wellness Visit</h3>
+                                <p>Dr. Emily Carter</p>
+                                <p>10:30 AM | ClearPoint Health</p>
+                            </div>
+
+                        </div>
+
+                        <a href="appointments.html">View all appointments</a>
+
+                    </div>
+
+                    <div class="dashboard-panel">
+
+                        <h2>Quick Actions</h2>
+
+                        <div class="quick-actions">
+
+                            <button onclick="window.location.href='appointments.html'">
+    Schedule Appointment
+</button>
+                            <button onclick="window.location.href='medical-records.html'">
+    View Medical Records
+</button>
+                            <button onclick="window.location.href='messages.html'">
+    Send a Message
+</button>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
